@@ -304,6 +304,7 @@ a.card__media:hover .card__go, a.card__media:focus-visible .card__go { transform
   position: relative; overflow: hidden; width: 3.5rem; height: 3.5rem; border-radius: 16px;
   display: grid; place-items: center; background: #0A0A0A; color: #fff; font-weight: 800; font-size: .8rem;
 }
+.school__mark--text { font-size: .68rem; letter-spacing: .02em; }
 .school__mark img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; padding: 2px; background: #fff; }
 .school__grid { display: grid; gap: 1.5rem; margin-top: 1.5rem; }
 @media (min-width: 800px) { .school__grid { grid-template-columns: 17rem minmax(0, 1fr); gap: 2.5rem; } }
